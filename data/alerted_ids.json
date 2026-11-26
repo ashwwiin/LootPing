@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-19T20:54:32.355615+00:00",
+  "last_updated": "2026-11-26T21:50:19.397274+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -253,6 +253,12 @@
       "worth": "$19.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-11-19T20:54:32.355543+00:00"
+    },
+    "gp_3857": {
+      "title": "Bread and Fred (Epic Games) Giveaway",
+      "worth": "$14.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-11-26T21:50:19.397160+00:00"
     }
   }
 }
