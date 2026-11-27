@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-26T21:50:19.397274+00:00",
+  "last_updated": "2026-11-27T21:34:08.273619+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -259,6 +259,18 @@
       "worth": "$14.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-11-26T21:50:19.397160+00:00"
+    },
+    "gp_3860": {
+      "title": "Dead Age 2 (GOG) Giveaway",
+      "worth": "$17.99",
+      "platforms": "PC, GOG, DRM-Free",
+      "timestamp": "2026-11-27T21:34:08.273493+00:00"
+    },
+    "gp_3859": {
+      "title": "Vertical Drop Heroes HD Steam Key Giveaway",
+      "worth": "$6.99",
+      "platforms": "PC, Steam",
+      "timestamp": "2026-11-27T21:34:08.273493+00:00"
     }
   }
 }
