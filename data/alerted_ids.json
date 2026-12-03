@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-27T21:34:08.273619+00:00",
+  "last_updated": "2026-12-03T15:15:36.788640+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -271,6 +271,12 @@
       "worth": "$6.99",
       "platforms": "PC, Steam",
       "timestamp": "2026-11-27T21:34:08.273493+00:00"
+    },
+    "gp_3866": {
+      "title": "Overclocked: A History of Violence (GOG) Giveaway",
+      "worth": "$14.99",
+      "platforms": "PC, GOG, DRM-Free",
+      "timestamp": "2026-12-03T15:15:36.788535+00:00"
     }
   }
 }
