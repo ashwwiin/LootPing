@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-03T15:15:36.788640+00:00",
+  "last_updated": "2026-12-04T09:47:21.539726+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -277,6 +277,12 @@
       "worth": "$14.99",
       "platforms": "PC, GOG, DRM-Free",
       "timestamp": "2026-12-03T15:15:36.788535+00:00"
+    },
+    "gp_3869": {
+      "title": "Strange Antiquities (Epic Games) Giveaway",
+      "worth": "$17.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-04T09:47:21.539611+00:00"
     }
   }
 }
