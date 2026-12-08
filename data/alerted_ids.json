@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-04T09:47:21.539726+00:00",
+  "last_updated": "2026-12-08T02:39:57.638890+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -283,6 +283,18 @@
       "worth": "$17.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-04T09:47:21.539611+00:00"
+    },
+    "gp_3874": {
+      "title": "Zi (Epic Games) Giveaway",
+      "worth": "$8.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-08T02:39:57.638768+00:00"
+    },
+    "gp_3873": {
+      "title": "Julai (Epic Games) Giveaway",
+      "worth": "$8.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-08T02:39:57.638768+00:00"
     }
   }
 }
