@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-08T02:39:57.638890+00:00",
+  "last_updated": "2026-12-10T03:30:01.916900+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -295,6 +295,24 @@
       "worth": "$8.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-08T02:39:57.638768+00:00"
+    },
+    "gp_3877": {
+      "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+      "worth": "$4.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-10T03:30:01.916761+00:00"
+    },
+    "gp_3876": {
+      "title": "Wondering Heart (Epic Games) Giveaway",
+      "worth": "$4.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-10T03:30:01.916761+00:00"
+    },
+    "gp_1302": {
+      "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+      "worth": "$14.99",
+      "platforms": "PC, Steam",
+      "timestamp": "2026-12-10T03:30:01.916761+00:00"
     }
   }
 }
