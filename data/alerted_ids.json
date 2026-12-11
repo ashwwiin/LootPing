@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-10T03:30:01.916900+00:00",
+  "last_updated": "2026-12-11T06:04:42.036424+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -313,6 +313,12 @@
       "worth": "$14.99",
       "platforms": "PC, Steam",
       "timestamp": "2026-12-10T03:30:01.916761+00:00"
+    },
+    "gp_3879": {
+      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+      "worth": "$39.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-11T06:04:42.036269+00:00"
     }
   }
 }
