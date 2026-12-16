@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-15T10:16:11.332073+00:00",
+  "last_updated": "2026-12-16T06:04:47.877190+00:00",
   "deals": {
     "gp_3782": {
       "title": "Shogun Showdown (Epic Games) Giveaway",
@@ -325,6 +325,12 @@
       "worth": "$4.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-15T10:16:11.331942+00:00"
+    },
+    "gp_3887": {
+      "title": "Courier of the Dead (Epic Games) Giveaway",
+      "worth": "$6.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-16T06:04:47.877074+00:00"
     }
   }
 }
