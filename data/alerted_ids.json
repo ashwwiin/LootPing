@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-17T18:00:36.612520+00:00",
+  "last_updated": "2026-12-17T22:23:57.361460+00:00",
   "deals": {
-    "gp_3784": {
-      "title": "Deadshot (Steam) Giveaway",
-      "worth": "$4.99",
-      "platforms": "PC, Steam",
-      "timestamp": "2026-09-18T21:09:46.865989+00:00"
-    },
     "gp_3786": {
       "title": "Truck Town: Kids and Toddlers Driving Game (Steam) Key Giveaway",
       "worth": "$14.99",
@@ -307,6 +301,12 @@
       "worth": "$9.99",
       "platforms": "PC, Steam",
       "timestamp": "2026-12-17T18:00:36.612405+00:00"
+    },
+    "gp_3889": {
+      "title": "The Dark Meadow (Mobile) Giveaway",
+      "worth": "$5.99",
+      "platforms": "Epic Games Store, Android, iOS",
+      "timestamp": "2026-12-17T22:23:57.361302+00:00"
     }
   }
 }
