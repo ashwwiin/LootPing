@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-21T21:15:24.284622+00:00",
+  "last_updated": "2026-12-22T19:34:13.006787+00:00",
   "deals": {
-    "gp_3786": {
-      "title": "Truck Town: Kids and Toddlers Driving Game (Steam) Key Giveaway",
-      "worth": "$14.99",
-      "platforms": "PC, Steam",
-      "timestamp": "2026-09-22T21:36:01.885236+00:00"
-    },
     "gp_3790": {
       "title": "Mechabellum (Epic Games) Giveaway",
       "worth": "$14.99",
@@ -355,6 +349,12 @@
       "worth": "$16.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-21T21:15:24.284514+00:00"
+    },
+    "gp_3906": {
+      "title": "Dungeon Clawler (Epic Games) Giveaway",
+      "worth": "$14.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-22T19:34:13.006646+00:00"
     }
   }
 }
