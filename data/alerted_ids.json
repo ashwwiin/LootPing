@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-22T19:34:13.006787+00:00",
+  "last_updated": "2026-12-23T19:14:58.080835+00:00",
   "deals": {
-    "gp_3790": {
-      "title": "Mechabellum (Epic Games) Giveaway",
-      "worth": "$14.99",
-      "platforms": "PC, Epic Games Store",
-      "timestamp": "2026-09-24T17:29:18.656868+00:00"
-    },
-    "gp_3029": {
-      "title": "Astrea: Six Sided Oracles (Epic Games) Giveaway",
-      "worth": "$24.99",
-      "platforms": "PC, Epic Games Store",
-      "timestamp": "2026-09-24T17:29:18.656868+00:00"
-    },
     "gp_3798": {
       "title": "BURIED STARS (Epic Games) Giveaway",
       "worth": "$39.99",
@@ -355,6 +343,12 @@
       "worth": "$14.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-22T19:34:13.006646+00:00"
+    },
+    "gp_3907": {
+      "title": "Fortune Seller (Epic Games) Giveaway",
+      "worth": "$6.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-23T19:14:58.080703+00:00"
     }
   }
 }
