@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T19:14:58.080835+00:00",
+  "last_updated": "2026-12-24T19:08:43.339262+00:00",
   "deals": {
     "gp_3798": {
       "title": "BURIED STARS (Epic Games) Giveaway",
@@ -349,6 +349,18 @@
       "worth": "$6.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-23T19:14:58.080703+00:00"
+    },
+    "gp_3909": {
+      "title": "Calico (Mobile) Giveaway",
+      "worth": "$11.99",
+      "platforms": "Epic Games Store, Android, iOS",
+      "timestamp": "2026-12-24T19:08:43.339137+00:00"
+    },
+    "gp_3908": {
+      "title": "Sea of Stars: Sunset Edition (Epic Games) Giveaway",
+      "worth": "$34.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-24T19:08:43.339137+00:00"
     }
   }
 }
