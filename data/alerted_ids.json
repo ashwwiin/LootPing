@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-27T18:12:25.551058+00:00",
+  "last_updated": "2026-12-28T22:53:33.943988+00:00",
   "deals": {
     "gp_3798": {
       "title": "BURIED STARS (Epic Games) Giveaway",
@@ -397,6 +397,18 @@
       "worth": "$14.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-27T18:12:25.550929+00:00"
+    },
+    "gp_609": {
+      "title": "Alien: Isolation (Epic Games) Giveaway",
+      "worth": "$39.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-28T22:53:33.943868+00:00"
+    },
+    "gp_3919": {
+      "title": "Two Skateboards Driving Simulator (Epic Games) Giveaway",
+      "worth": "$1.79",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-28T22:53:33.943868+00:00"
     }
   }
 }
