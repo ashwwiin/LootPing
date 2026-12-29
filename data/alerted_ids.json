@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-28T22:53:33.943988+00:00",
+  "last_updated": "2026-12-29T20:20:59.307653+00:00",
   "deals": {
     "gp_3798": {
       "title": "BURIED STARS (Epic Games) Giveaway",
@@ -409,6 +409,12 @@
       "worth": "$1.79",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-28T22:53:33.943868+00:00"
+    },
+    "gp_3920": {
+      "title": "The Survivalists (Epic Games) Giveaway",
+      "worth": "$24.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-29T20:20:59.307532+00:00"
     }
   }
 }
