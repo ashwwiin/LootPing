@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-29T20:20:59.307653+00:00",
+  "last_updated": "2026-12-30T19:50:45.745112+00:00",
   "deals": {
-    "gp_3798": {
-      "title": "BURIED STARS (Epic Games) Giveaway",
-      "worth": "$39.99",
-      "platforms": "PC, Epic Games Store",
-      "timestamp": "2026-10-01T18:32:41.850765+00:00"
-    },
-    "gp_3797": {
-      "title": "System Shock 2: 25th Anniversary Remaster (Epic Games) Giveaway",
-      "worth": "$29.99",
-      "platforms": "PC, Epic Games Store",
-      "timestamp": "2026-10-01T18:32:41.850765+00:00"
-    },
     "gp_3801": {
       "title": "Bounty Train (GOG) Giveaway",
       "worth": "$9.99",
@@ -415,6 +403,18 @@
       "worth": "$24.99",
       "platforms": "PC, Epic Games Store",
       "timestamp": "2026-12-29T20:20:59.307532+00:00"
+    },
+    "gp_3922": {
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "worth": "$29.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-30T19:50:45.744973+00:00"
+    },
+    "gp_3921": {
+      "title": "Anna's Quest (GOG) Giveaway",
+      "worth": "$19.99",
+      "platforms": "PC, GOG",
+      "timestamp": "2026-12-30T19:50:45.744973+00:00"
     }
   }
 }
