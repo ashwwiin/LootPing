@@ -1,13 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-12-30T19:50:45.745112+00:00",
+  "last_updated": "2026-12-31T20:06:19.712126+00:00",
   "deals": {
-    "gp_3801": {
-      "title": "Bounty Train (GOG) Giveaway",
-      "worth": "$9.99",
-      "platforms": "PC, GOG, DRM-Free",
-      "timestamp": "2026-10-02T17:59:25.508036+00:00"
-    },
     "gp_3804": {
       "title": "Spooky Cats Steam Key Giveaway",
       "worth": "$2.99",
@@ -415,6 +409,18 @@
       "worth": "$19.99",
       "platforms": "PC, GOG",
       "timestamp": "2026-12-30T19:50:45.744973+00:00"
+    },
+    "gp_3924": {
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "worth": "$19.99",
+      "platforms": "Epic Games Store, iOS, Android",
+      "timestamp": "2026-12-31T20:06:19.711982+00:00"
+    },
+    "gp_3923": {
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "worth": "$29.99",
+      "platforms": "PC, Epic Games Store",
+      "timestamp": "2026-12-31T20:06:19.711982+00:00"
     }
   }
 }
